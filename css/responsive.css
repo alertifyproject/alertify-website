@@ -1,0 +1,285 @@
+
+
+@media screen and (max-width:1024px){
+
+
+.hero h1{
+
+    font-size:4.5rem;
+}
+
+.hero h2{
+
+    font-size:1.3rem;
+}
+
+.section{
+
+    padding:100px 20px;
+}
+
+.overview-grid{
+
+    grid-template-columns:1fr;
+}
+
+}
+
+/* ==========================
+Tablets
+========================== */
+
+@media screen and (max-width:768px){
+
+
+/* Navigation */
+
+.navbar{
+
+    padding:15px 5%;
+}
+
+.nav-links{
+
+    position:absolute;
+
+    top:80px;
+    left:0;
+
+    width:100%;
+
+    background:#0F172A;
+
+    flex-direction:column;
+
+    text-align:center;
+
+    gap:20px;
+
+    padding:30px 0;
+
+    display:none;
+}
+
+.nav-links.active{
+
+    display:flex;
+}
+
+.menu-btn{
+
+    display:block;
+
+    color:white;
+}
+
+/* Hero */
+
+.hero{
+
+    padding:120px 20px;
+}
+
+.hero h1{
+
+    font-size:3.5rem;
+}
+
+.hero h2{
+
+    font-size:1.1rem;
+}
+
+.hero p{
+
+    font-size:.95rem;
+}
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    align-items:center;
+}
+
+.btn-primary,
+.btn-secondary{
+
+    width:220px;
+
+    text-align:center;
+}
+
+/* Sections */
+
+.section-title h2{
+
+    font-size:2.2rem;
+}
+
+.section-title p{
+
+    font-size:.95rem;
+}
+
+/* Features */
+
+.features-grid{
+
+    grid-template-columns:1fr;
+}
+
+/* Team */
+
+.team-grid{
+
+    grid-template-columns:1fr;
+}
+
+/* Architecture */
+
+.arch-box{
+
+    width:100%;
+    max-width:320px;
+}
+
+/* Video */
+
+.video-wrapper iframe{
+
+    height:400px;
+}
+
+
+}
+
+/* ==========================
+Mobile Phones
+========================== */
+
+@media screen and (max-width:576px){
+
+
+.hero h1{
+
+    font-size:2.8rem;
+}
+
+.hero h2{
+
+    font-size:1rem;
+}
+
+.hero p{
+
+    font-size:.9rem;
+
+    line-height:1.7;
+}
+
+.section{
+
+    padding:80px 15px;
+}
+
+.section-title h2{
+
+    font-size:1.8rem;
+}
+
+.glass-card{
+
+    padding:25px;
+}
+
+.feature-card{
+
+    padding:25px;
+}
+
+.team-card{
+
+    padding:25px;
+}
+
+.video-wrapper iframe{
+
+    height:250px;
+}
+
+.logo-container span{
+
+    font-size:1.2rem;
+}
+
+.logo-container img{
+
+    width:35px;
+}
+
+.footer{
+
+    padding:40px 15px;
+}
+
+.footer h3{
+
+    font-size:1.3rem;
+}
+
+.footer p{
+
+    font-size:.9rem;
+}
+
+
+}
+
+/* ==========================
+Small Phones
+========================== */
+
+@media screen and (max-width:400px){
+
+
+.hero h1{
+
+    font-size:2.3rem;
+}
+
+.hero h2{
+
+    font-size:.9rem;
+}
+
+.btn-primary,
+.btn-secondary{
+
+    width:100%;
+}
+
+.section-title h2{
+
+    font-size:1.6rem;
+}
+
+
+}
+
+/* ==========================
+Landscape Mobile
+========================== */
+
+@media screen and (max-height:500px){
+
+
+.hero{
+
+    min-height:auto;
+
+    padding:120px 20px;
+}
+
+
+}
